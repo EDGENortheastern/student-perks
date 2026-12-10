@@ -17,7 +17,7 @@ Free to join. Unlocks student discounts at hundreds of brands for food, fashion,
 ## Travel
 
 ### Apprentice Oyster Card (London)
-- [ ] Confirmed this is available to us (used by at least one IFCSP DA)
+- [ ] Untested, needs a DA to confirm this is available to us.
 
 https://tfl.gov.uk/how-to-pay/discounts-and-photocards/apprentice-oyster-photocard
 
