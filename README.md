@@ -21,6 +21,38 @@ https://totum.com/apprentices
 
 Exclusive discounts across 500+ brands
 
+
+### UniDays
+- [x] Tested, confirmed this works for IFCSP DAs
+
+👉 [Sign up to UniDays](https://www.myunidays.com/GB/en-GB)
+
+Free to join. Unlocks student discounts at hundreds of brands for food, fashion, tech and travel.
+
+
+### Amazon Prime Student
+- [x] Tested, confirmed this works for IFCSP DAs
+
+📮 [Sign up to Amazon Prime Student](https://www.amazon.co.uk/amazonprime?primeCampaignId=studentWlpPrimeRedir&ref=st_wlp_pr_redir)
+
+6 months free trial followed by half price Prime membership offering free fast delivery, videos, books and more.
+
+
+### SKD Porter Card
+- [x] Tested, confirmed this works for IFCSP DAs
+
+🍻 [Sign up for a SKD Porter Card](https://www.skdocks.co.uk/community/)
+
+ Go to Devon House main reception to get your card. Offers discounts on goods and events at businesses around St Katherine's Docks, like 20% discount on drinks at the Dickens Inn!
+
+
+### Apple Education Store
+- [ ] Untested, needs a DA to confirm this is available to us
+
+🍏 [Sign into Apple education store](https://www.apple.com/uk-edu/store)
+
+Discounts on AppleCare+, Music plans with free  Apple TV, reduced price on Apple creator studio and more.
+
 ## Learning
 
 ## Travel
@@ -40,3 +72,17 @@ https://www.nationalexpress.com/en/students
 20% off coach tickets Mon-Thu
 
 10% off coach tickets Fri-Sun
+
+### Forest Bike Hire
+- [x] Tested, confirmed this works for IFCSP DAs
+
+🚴‍♂️ [Sign up for Forest Bike Discounts](https://forest.bike/blog/how-to-access-discounted-rides-with-forest-bikes)
+
+Available through the Forest Bikes app. 50% off Pay as You Go rides.
+
+### Lime Bike Hire
+- [x] Tested, confirmed this works for IFCSP DAs
+
+🚴‍♀️ [Sign up for Lime Bike Discounts]((https://limeaccess.zendesk.com/hc/en-gb/articles/10765909880603-Lime-Access-Program-Overview-Apply-United-Kingdom ))
+
+Half price Pay as You Go rides.
