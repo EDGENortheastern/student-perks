@@ -7,10 +7,19 @@ Welcome! 👋 Being a student comes with some great perks! Our cohort decided to
 ## 🛍️ Shopping
 
 ### Student Beans
+- [x] Tested, confirmed this works for IFCSP DAs
+
+👉 [Sign up to Student Beans](https://www.studentbeans.com)
 
 Free to join. Unlocks student discounts at hundreds of brands for food, fashion, tech and travel.
 
-👉 [Sign up to Student Beans](https://www.studentbeans.com)
+
+### TOTUM
+- [ ] Untested, needs a DA to confirm this is available to us
+
+https://totum.com/apprentices
+
+Exclusive discounts across 500+ brands
 
 ## Learning
 
@@ -22,3 +31,12 @@ Free to join. Unlocks student discounts at hundreds of brands for food, fashion,
 https://tfl.gov.uk/how-to-pay/discounts-and-photocards/apprentice-oyster-photocard
 
 Saves 30% on adult-rate Travelcards and Bus & Tram Pass season tickets.
+
+### National Express
+- [ ] Untested, needs a DA to confirm this is available to us.
+
+https://www.nationalexpress.com/en/students
+
+20% off coach tickets Mon-Thu
+
+10% off coach tickets Fri-Sun
