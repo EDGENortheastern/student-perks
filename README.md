@@ -83,6 +83,16 @@ Available through the Forest Bikes app. 50% off Pay as You Go rides.
 ### Lime Bike Hire
 - [x] Tested, confirmed this works for IFCSP DAs
 
-🚴‍♀️ [Sign up for Lime Bike Discounts]((https://limeaccess.zendesk.com/hc/en-gb/articles/10765909880603-Lime-Access-Program-Overview-Apply-United-Kingdom ))
+🚴‍♀️ [Sign up for Lime Bike Discounts](https://limeaccess.zendesk.com/hc/en-gb/articles/10765909880603-Lime-Access-Program-Overview-Apply-United-Kingdom )
 
 Half price Pay as You Go rides.
+
+
+## Other offers
+
+### Google One
+- [x] Tested, confirmed this works for IFCSP DAs
+
+🌐 [Sign up for Google One AI benefits](https://gemini.google/gb/students/) 
+
+Claim a one-year Google AI Plus student plan at no cost, with discounted plans available for a limited time afterwards.
