@@ -6,7 +6,7 @@ Welcome! 👋 Being a student comes with some great perks! Our cohort decided to
 
 ## Abbreviations
 
-IFCSP - intensive foundations to computer science and programming
+IFCSP - Intensive Foundations to Computer Science and Programming
 
 DA - degree apprentice
 
