@@ -4,6 +4,12 @@
 
 Welcome! 👋 Being a student comes with some great perks! Our cohort decided to make this repository and keep adding information about those perks. Or deleting if perks get unperked. 
 
+## Abbreviations
+
+IFCSP - intensive foundations to computer science and programming
+
+DA - degree apprentice
+
 ## 🛍️ Shopping
 
 ### Student Beans
