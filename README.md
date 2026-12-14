@@ -8,7 +8,7 @@ Welcome! 👋 Being a student comes with some great perks! Our cohort decided to
 
 IFCSP - Intensive Foundations to Computer Science and Programming
 
-DA - degree apprentice
+DA - Degree Apprentice
 
 ## 🛍️ Shopping
 
