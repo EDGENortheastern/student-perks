@@ -61,6 +61,27 @@ Discounts on AppleCare+, Music plans with free  Apple TV, reduced price on Apple
 
 ## Learning
 
+### GitHub Student Developers Pack
+- [x] Tested, confirmed this works for IFCSP DAs
+
+<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/b4666ad9-4274-45dc-ac73-1b37f49c7fe2" /> [Apply for a GitHub Student Developers Pack](https://github.com/education)
+
+Get Copilot for free, 180 monthly Codespaces hours for cloud coding, unlimited private repositories with GitHub Pro or Team, and dozens of premium tools in the Student Developer Pack.
+
+### JetBrains Student Pack
+- [ ] Untested, needs a DA to confirm this is available to us
+
+<img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/5055a689-8ca6-4314-bf3c-5d87292a2665" /> [Learn more about JetBrains Student Pack](https://www.jetbrains.com/academy/student-pack/)
+
+Professional developer tools for study and job prep.
+
+### Azure for students
+- [ ] Untested, needs a DA to confirm this is available to us
+
+<img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/2e00cba6-2748-40e6-9b79-ca02882b3d5f" /> [Sign up for free Azure credit](https://azure.microsoft.com/en-gb/free/students)
+
+Access to full catalog of services up to free amounts and USD100 credit
+
 ## Travel
 
 ### Apprentice Oyster Card (London)
